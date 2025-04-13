@@ -1,6 +1,5 @@
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
-@Suppress("DSL_SCOPE_VIOLATION")
 plugins {
     id("java-test-fixtures")
     alias(libs.plugins.kotlin)
@@ -12,3 +11,5 @@ tasks.withType<KotlinCompile> {
         jvmTarget = "11"
     }
 }
+
+tasks.withType<PublishToMavenRepository>().configureEach { enabled = false }

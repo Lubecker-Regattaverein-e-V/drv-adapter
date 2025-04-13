@@ -1,10 +1,12 @@
-image: eclipse-temurin:17-jdk
+image: bitnami/java:17-debian-12
 
 variables:
   GRADLE_OPTS: "-Dorg.gradle.daemon=false"
 
 before_script:
   - export GRADLE_USER_HOME=`pwd`/.gradle
+  - apt-get update -qy
+  - apt-get install -y git
 
 cache:
   paths:

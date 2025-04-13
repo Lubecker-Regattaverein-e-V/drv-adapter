@@ -14,5 +14,8 @@ data class Cost(
 	val currency: String? = null,
 
 	@field:JsonProperty("amount")
-	val amount: Double? = null
+	val amount: Amount? = null,
+
+	@field:JsonProperty("amount_late")
+	val amount_late: Amount? = null
 )
