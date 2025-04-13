@@ -27,8 +27,12 @@ object RegattaEventsTestData {
             .plus(293, ChronoUnit.MILLIS)
             .plus(354, ChronoUnit.MICROS)
             .toInstant(ZoneOffset.UTC),
-        "2.0"
+        "4.0"
     )
+
+    val TEST_AMOUNT = Amount(1.0, 1.1, 1.2, 1.3, 1.4)
+
+    val TEST_AMOUNT_LATE = Amount(1.5, 1.6, 1.7, 1.8, 1.9)
 
     val TEST_EVENT_1 = Event(
         "01871586-daf2-71ff-a129-49c7089c2b37",
@@ -38,13 +42,11 @@ object RegattaEventsTestData {
         "(WP)*",
         "M",
         false,
-        listOf(RegattaDay(LocalDate.of(2023, Month.APRIL, 29),24)),
+        listOf(RegattaDay(LocalDate.of(2023, Month.APRIL, 29), 24)),
         null,
         Category("0186744a-be10-73f6-a6d3-f6764796053d", "A", "Senior A"),
         BoatType("0186744a-6aee-72f1-b997-5b43647e9ada", "4-", "Vierer ohne St."),
-        Cost("0187273a-ce47-7333-805e-4ba38cb007f3", "Vierer", "EUR", 30.0),
-        "333",
-        "444"
+        Cost("0187273a-ce47-7333-805e-4ba38cb007f3", "Vierer", "EUR", TEST_AMOUNT, TEST_AMOUNT_LATE),
     )
 
     val TEST_EVENT_2 = Event(
@@ -56,13 +58,13 @@ object RegattaEventsTestData {
         "M",
         true,
         listOf(
-            RegattaDay(LocalDate.of(2023, Month.APRIL, 29),25),
-            RegattaDay(LocalDate.of(2023, Month.APRIL, 30),26)
-            ),
+            RegattaDay(LocalDate.of(2023, Month.APRIL, 29), 25),
+            RegattaDay(LocalDate.of(2023, Month.APRIL, 30), 26)
+        ),
         "testRemarks",
         Category("0186744a-bdad-7003-9f5e-f9f947c149c9", "A Lgr. III", "Junior A Leistungsgruppe III"),
         BoatType("0186744a-6aa9-71d6-990c-1a071de5a488", "1x", "Einer"),
-        Cost("0187273a-1906-7013-8984-7a8416d80fcd", "Einer", "EUR", 18.0)
+        Cost("0187273a-1906-7013-8984-7a8416d80fcd", "Einer", "EUR", TEST_AMOUNT, TEST_AMOUNT_LATE)
     )
 
     val TEST_EVENTS = DrvRegatta(

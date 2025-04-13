@@ -39,10 +39,4 @@ data class Event(
 
     @field:JsonProperty("cost")
 	val cost: Cost? = null,
-
-    @field:JsonProperty("parent_event_id")
-	val parentEventId: String? = null,
-
-    @field:JsonProperty("number_addition")
-	val numberAddition: String? = null
 )

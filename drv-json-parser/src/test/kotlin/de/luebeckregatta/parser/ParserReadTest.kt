@@ -22,7 +22,7 @@ class ParserReadTest {
             .isEqualTo(RegattaEventsTestData.TEST_EVENTS)
 
         softly.assertThat(actualParsedEvents.events)
-            .hasSize(250)
+            .hasSize(2)
 
         val actualFirstEvent = actualParsedEvents.events[0]
         val actualSecondEvent = actualParsedEvents.events[1]

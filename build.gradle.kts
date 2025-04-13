@@ -1,4 +1,3 @@
-@Suppress("DSL_SCOPE_VIOLATION")
 plugins {
     alias(libs.plugins.git.version) apply false
 }
@@ -14,10 +13,11 @@ subprojects {
 
     group = "de.luebeckregatta"
     val gitVersion: groovy.lang.Closure<String> by extra
-    version = gitVersion()
+    version = gitVersion(mapOf("prefix" to "versions/")) // versions/1.0.0 -> 1.0.0
 
     configure<JavaPluginExtension> {
         sourceCompatibility = JavaVersion.VERSION_11
+        withSourcesJar()
     }
 
     configure<PublishingExtension> {
@@ -51,4 +51,6 @@ subprojects {
     }
 }
 
-
+tasks.wrapper {
+    gradleVersion = "8.8"
+}
