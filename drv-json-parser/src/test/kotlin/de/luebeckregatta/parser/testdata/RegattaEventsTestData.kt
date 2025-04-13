@@ -47,6 +47,8 @@ object RegattaEventsTestData {
         Category("0186744a-be10-73f6-a6d3-f6764796053d", "A", "Senior A"),
         BoatType("0186744a-6aee-72f1-b997-5b43647e9ada", "4-", "Vierer ohne St."),
         Cost("0187273a-ce47-7333-805e-4ba38cb007f3", "Vierer", "EUR", TEST_AMOUNT, TEST_AMOUNT_LATE),
+        "333",
+        "444"
     )
 
     val TEST_EVENT_2 = Event(
@@ -64,7 +66,9 @@ object RegattaEventsTestData {
         "testRemarks",
         Category("0186744a-bdad-7003-9f5e-f9f947c149c9", "A Lgr. III", "Junior A Leistungsgruppe III"),
         BoatType("0186744a-6aa9-71d6-990c-1a071de5a488", "1x", "Einer"),
-        Cost("0187273a-1906-7013-8984-7a8416d80fcd", "Einer", "EUR", TEST_AMOUNT, TEST_AMOUNT_LATE)
+        Cost("0187273a-1906-7013-8984-7a8416d80fcd", "Einer", "EUR", TEST_AMOUNT, TEST_AMOUNT_LATE),
+        "333",
+        "444"
     )
 
     val TEST_EVENTS = DrvRegatta(

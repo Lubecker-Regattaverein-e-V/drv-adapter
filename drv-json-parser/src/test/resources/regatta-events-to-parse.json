@@ -4456,7 +4456,9 @@
                     "vat": 1.8,
                     "rate": 1.9
                 }
-            }
+            },
+            "parent_event_id" : "333",
+            "number_addition": "444"
         },
         {
             "id": "01871586-db00-7126-8939-1211d0363eb0",
@@ -4506,7 +4508,9 @@
                     "vat": 1.8,
                     "rate": 1.9
                 }
-            }
+            },
+            "parent_event_id" : "333",
+            "number_addition": "444"
         }
     ],
     "club_boats": []
