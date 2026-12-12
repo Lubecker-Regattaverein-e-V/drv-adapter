@@ -1,19 +1,14 @@
 package de.luebeckregatta.csv.parser
 
-import com.fasterxml.jackson.databind.DeserializationFeature
-import com.fasterxml.jackson.dataformat.csv.CsvMapper
-import com.fasterxml.jackson.dataformat.csv.CsvSchema
-import com.fasterxml.jackson.module.kotlin.KotlinModule
+import tools.jackson.dataformat.csv.CsvMapper
+import tools.jackson.dataformat.csv.CsvSchema
+import tools.jackson.module.kotlin.KotlinModule
 import de.luebeckregatta.drv.model.csv.ActiveAthlet
 
 object DrvCsvParser {
 
-    private val kotlinModule = KotlinModule.Builder()
-        .build()
-
     private val csvMapper = CsvMapper.builder()
-        .configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false)
-        .addModule(kotlinModule)
+        .addModule(KotlinModule.Builder().build())
         .build()
 
     fun parseDrvActiveAthlets(csvString: String): List<ActiveAthlet> {
