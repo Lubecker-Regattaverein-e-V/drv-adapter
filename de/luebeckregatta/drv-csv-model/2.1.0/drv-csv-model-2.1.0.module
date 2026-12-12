@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.luebeckregatta",
+    "module": "drv-csv-model",
+    "version": "2.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drv-csv-model-2.1.0.jar",
+          "url": "drv-csv-model-2.1.0.jar",
+          "size": 3779,
+          "sha512": "b746faa553f67627c7b26fe2e5012586ee8eba5c84089b711691ff164ac1c44bad0719f8049f34bfb1c824ff5138d7edc5f26374df6e6c05cd6e72e1b742b221",
+          "sha256": "3d60c0a9b1b9ebf440fdff76ac6be3d5a97b7c37318759194450979c1822536c",
+          "sha1": "05c5ade5818d88095f147509a2553f4347101dc5",
+          "md5": "0ff343614a06cde17133e2b10486bbca"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-annotations",
+          "version": {
+            "requires": "2.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drv-csv-model-2.1.0.jar",
+          "url": "drv-csv-model-2.1.0.jar",
+          "size": 3779,
+          "sha512": "b746faa553f67627c7b26fe2e5012586ee8eba5c84089b711691ff164ac1c44bad0719f8049f34bfb1c824ff5138d7edc5f26374df6e6c05cd6e72e1b742b221",
+          "sha256": "3d60c0a9b1b9ebf440fdff76ac6be3d5a97b7c37318759194450979c1822536c",
+          "sha1": "05c5ade5818d88095f147509a2553f4347101dc5",
+          "md5": "0ff343614a06cde17133e2b10486bbca"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "drv-csv-model-2.1.0-sources.jar",
+          "url": "drv-csv-model-2.1.0-sources.jar",
+          "size": 1333,
+          "sha512": "a8a182809a396f20b363c4ef6af9f9061f744eb424e4df81ae282d1c2a39001cb3728cdd54334b81f8dcc037d83bbd9aa4f7cfeb473fbb080045152feebbe7db",
+          "sha256": "254470fd7a545fc695898353e3a59f3910587860af1dd9d1966e6b3df46122d7",
+          "sha1": "670a9e7b8acef6a359a307063f01b39b54531cdc",
+          "md5": "215e3dae03fb65771ad2082aa7689359"
+        },
+        {
+          "name": "drv-csv-model-2.1.0-sources.jar",
+          "url": "drv-csv-model-2.1.0-sources.jar",
+          "size": 1333,
+          "sha512": "a8a182809a396f20b363c4ef6af9f9061f744eb424e4df81ae282d1c2a39001cb3728cdd54334b81f8dcc037d83bbd9aa4f7cfeb473fbb080045152feebbe7db",
+          "sha256": "254470fd7a545fc695898353e3a59f3910587860af1dd9d1966e6b3df46122d7",
+          "sha1": "670a9e7b8acef6a359a307063f01b39b54531cdc",
+          "md5": "215e3dae03fb65771ad2082aa7689359"
+        }
+      ]
+    }
+  ]
+}

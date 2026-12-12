@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.luebeckregatta",
+    "module": "drv-json-model",
+    "version": "2.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drv-json-model-2.1.0.jar",
+          "url": "drv-json-model-2.1.0.jar",
+          "size": 20756,
+          "sha512": "0648a960309df6446b3fbadaf420e10f6b494acc75f4683f4e9cc59e32e1a5bf383e18d27e09d7402b79b39b1e3f648eb2ea62bba5142a6fdd77409ee7f512aa",
+          "sha256": "240bc840930b0ee87d32cefebe99bceef43ed5d349496723b4fbb412df942f6a",
+          "sha1": "739bd81649fd139ae915e6e2d987ff26a3eb3e0c",
+          "md5": "abe6dfe7e6ded99313049ccbb20d1a4a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-annotations",
+          "version": {
+            "requires": "2.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drv-json-model-2.1.0.jar",
+          "url": "drv-json-model-2.1.0.jar",
+          "size": 20756,
+          "sha512": "0648a960309df6446b3fbadaf420e10f6b494acc75f4683f4e9cc59e32e1a5bf383e18d27e09d7402b79b39b1e3f648eb2ea62bba5142a6fdd77409ee7f512aa",
+          "sha256": "240bc840930b0ee87d32cefebe99bceef43ed5d349496723b4fbb412df942f6a",
+          "sha1": "739bd81649fd139ae915e6e2d987ff26a3eb3e0c",
+          "md5": "abe6dfe7e6ded99313049ccbb20d1a4a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "drv-json-model-2.1.0-sources.jar",
+          "url": "drv-json-model-2.1.0-sources.jar",
+          "size": 4089,
+          "sha512": "5e02ca8d4811ca6d49408e83d46c14bcd47d7dd0334e4c3d339476b3fb27f6994510dc3abcccc6afe1e5503d7853cf224ea0b7412fbfaad6847c8facf070d550",
+          "sha256": "e5d0b72a17da7a9a383dbb88f7c8ec949ba341aa7a19b19dc10f5c0e85f33905",
+          "sha1": "c53f9874a7e885dbb3c19babbe7b0d9581316674",
+          "md5": "d6bd9f0206c4cb7008be5bd7629a795d"
+        },
+        {
+          "name": "drv-json-model-2.1.0-sources.jar",
+          "url": "drv-json-model-2.1.0-sources.jar",
+          "size": 4089,
+          "sha512": "5e02ca8d4811ca6d49408e83d46c14bcd47d7dd0334e4c3d339476b3fb27f6994510dc3abcccc6afe1e5503d7853cf224ea0b7412fbfaad6847c8facf070d550",
+          "sha256": "e5d0b72a17da7a9a383dbb88f7c8ec949ba341aa7a19b19dc10f5c0e85f33905",
+          "sha1": "c53f9874a7e885dbb3c19babbe7b0d9581316674",
+          "md5": "d6bd9f0206c4cb7008be5bd7629a795d"
+        }
+      ]
+    }
+  ]
+}

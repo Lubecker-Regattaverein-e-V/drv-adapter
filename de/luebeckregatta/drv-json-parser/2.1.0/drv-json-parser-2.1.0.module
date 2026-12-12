@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.luebeckregatta",
+    "module": "drv-json-parser",
+    "version": "2.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "de.luebeckregatta",
+          "module": "drv-json-model",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drv-json-parser-2.1.0.jar",
+          "url": "drv-json-parser-2.1.0.jar",
+          "size": 2162,
+          "sha512": "388a01e63d7164effecd4eb7e90b516b1001ffd85cc03672d10b36ea4a76781efdc471ffd5b1bd41db9da16a07c01c82eccad7ad4b0c5e0558df69e96296e360",
+          "sha256": "ec47b6a43251dbcfb0b9244fb5af668f36931f4e33d80c7116536877cf26094f",
+          "sha1": "b1ac19a91648016f237e42e467440034f58cf1a5",
+          "md5": "57c22ed831bfd416f3d69441373fa6b4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "tools.jackson.module",
+          "module": "jackson-module-kotlin",
+          "version": {
+            "requires": "3.1.8"
+          }
+        },
+        {
+          "group": "de.luebeckregatta",
+          "module": "drv-json-model",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drv-json-parser-2.1.0.jar",
+          "url": "drv-json-parser-2.1.0.jar",
+          "size": 2162,
+          "sha512": "388a01e63d7164effecd4eb7e90b516b1001ffd85cc03672d10b36ea4a76781efdc471ffd5b1bd41db9da16a07c01c82eccad7ad4b0c5e0558df69e96296e360",
+          "sha256": "ec47b6a43251dbcfb0b9244fb5af668f36931f4e33d80c7116536877cf26094f",
+          "sha1": "b1ac19a91648016f237e42e467440034f58cf1a5",
+          "md5": "57c22ed831bfd416f3d69441373fa6b4"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "drv-json-parser-2.1.0-sources.jar",
+          "url": "drv-json-parser-2.1.0-sources.jar",
+          "size": 1028,
+          "sha512": "b4f361120f90825aec66f851adb83fe709a192fb30d677d2fe56aede60f0ec86aa1e4a46673a2fd2306aabe8f9ceb6f2d27a9f5007b654d47f414b6aabe62e7f",
+          "sha256": "d66f211b62afd16f3f79fc816389caa6f33fb42c63824390ca9d17f67984673a",
+          "sha1": "1ee61a18f72b7ac8fd6f736507c93938545df0a8",
+          "md5": "2d84a5a69bf3934f12759557becd6986"
+        },
+        {
+          "name": "drv-json-parser-2.1.0-sources.jar",
+          "url": "drv-json-parser-2.1.0-sources.jar",
+          "size": 1028,
+          "sha512": "b4f361120f90825aec66f851adb83fe709a192fb30d677d2fe56aede60f0ec86aa1e4a46673a2fd2306aabe8f9ceb6f2d27a9f5007b654d47f414b6aabe62e7f",
+          "sha256": "d66f211b62afd16f3f79fc816389caa6f33fb42c63824390ca9d17f67984673a",
+          "sha1": "1ee61a18f72b7ac8fd6f736507c93938545df0a8",
+          "md5": "2d84a5a69bf3934f12759557becd6986"
+        }
+      ]
+    }
+  ]
+}

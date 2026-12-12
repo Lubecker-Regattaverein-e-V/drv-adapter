@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.luebeckregatta",
+    "module": "drv-xml-model",
+    "version": "2.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "drv-xml-model-2.1.0.jar",
+          "url": "drv-xml-model-2.1.0.jar",
+          "size": 69725,
+          "sha512": "694b858fbd334e91aff39f5ca0d9b7d41f1d04849d9de4cf488b90acd94065235b9573158928e7d5799dd5c9504ea47853d5464ab4ceadfceed7d13e3260301a",
+          "sha256": "68d3763ca8fb16876f8609ec85f7a937970eb5aee1effb21122cd9e612d08984",
+          "sha1": "46b95d4bdfa7e3237222d68c619240c191c1a94a",
+          "md5": "c6f907409bc6858a2185b91009dc95c6"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.threeten-jaxb",
+          "module": "threeten-jaxb-core",
+          "version": {
+            "requires": "2.2.0"
+          }
+        },
+        {
+          "group": "jakarta.xml.bind",
+          "module": "jakarta.xml.bind-api",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drv-xml-model-2.1.0.jar",
+          "url": "drv-xml-model-2.1.0.jar",
+          "size": 69725,
+          "sha512": "694b858fbd334e91aff39f5ca0d9b7d41f1d04849d9de4cf488b90acd94065235b9573158928e7d5799dd5c9504ea47853d5464ab4ceadfceed7d13e3260301a",
+          "sha256": "68d3763ca8fb16876f8609ec85f7a937970eb5aee1effb21122cd9e612d08984",
+          "sha1": "46b95d4bdfa7e3237222d68c619240c191c1a94a",
+          "md5": "c6f907409bc6858a2185b91009dc95c6"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "drv-xml-model-2.1.0-sources.jar",
+          "url": "drv-xml-model-2.1.0-sources.jar",
+          "size": 60741,
+          "sha512": "8f093fdb16acbbcad6cc8e5531e021b96ebfb7557345f05f249b4ec672abe7bd847dcd29666f0a84c8da4b037f068f9d113d57bcf74cc507b3074b73fc72b03b",
+          "sha256": "9f99abc80adbf0e6b8c24f3f0387e6e1b2de706e2df0fe881e16f98622604f94",
+          "sha1": "60f6555d1b33661abe601b86d32743255997b20f",
+          "md5": "46367589c9ed7ddb03ed3cdc8a989567"
+        }
+      ]
+    }
+  ]
+}

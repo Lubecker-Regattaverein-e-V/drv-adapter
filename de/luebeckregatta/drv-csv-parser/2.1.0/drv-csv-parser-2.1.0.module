@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.luebeckregatta",
+    "module": "drv-csv-parser",
+    "version": "2.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "de.luebeckregatta",
+          "module": "drv-csv-model",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drv-csv-parser-2.1.0.jar",
+          "url": "drv-csv-parser-2.1.0.jar",
+          "size": 2429,
+          "sha512": "efabe0e6e81441477de101b1574d895c4abb38466f6c1af750e349fce7e99e81fc55e01c197b897a33609cbe3c97c504c14dca4dfc6a75aac1084bc839477ac0",
+          "sha256": "45a923984a7e51cfc7c3afe6bfd54499a1a0c029ac0a222de234e30f3d54ba29",
+          "sha1": "656cc434816e196c8e73377f6bf00303f2da81c7",
+          "md5": "83ee63cfdc80f8d605c4be64bed69750"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "tools.jackson.dataformat",
+          "module": "jackson-dataformat-csv",
+          "version": {
+            "requires": "3.1.8"
+          }
+        },
+        {
+          "group": "tools.jackson.module",
+          "module": "jackson-module-kotlin",
+          "version": {
+            "requires": "3.1.8"
+          }
+        },
+        {
+          "group": "de.luebeckregatta",
+          "module": "drv-csv-model",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drv-csv-parser-2.1.0.jar",
+          "url": "drv-csv-parser-2.1.0.jar",
+          "size": 2429,
+          "sha512": "efabe0e6e81441477de101b1574d895c4abb38466f6c1af750e349fce7e99e81fc55e01c197b897a33609cbe3c97c504c14dca4dfc6a75aac1084bc839477ac0",
+          "sha256": "45a923984a7e51cfc7c3afe6bfd54499a1a0c029ac0a222de234e30f3d54ba29",
+          "sha1": "656cc434816e196c8e73377f6bf00303f2da81c7",
+          "md5": "83ee63cfdc80f8d605c4be64bed69750"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "drv-csv-parser-2.1.0-sources.jar",
+          "url": "drv-csv-parser-2.1.0-sources.jar",
+          "size": 1194,
+          "sha512": "029e1c90e86cb005bbc2bd714ad7c61a262cddd7557b7632c304b24ca7ae4e3a838c5cd9f45aea268b49c824a44af50064b3ab3430086bfbbe8d6d6b0f4cff2e",
+          "sha256": "0f3530d3f865dc3332e925b71cf631cec03165ec4555e5c754650d0eff42af2b",
+          "sha1": "4e259f24fd486aa689714fabb721d0d42b5f5d30",
+          "md5": "98384b656d4e58285d103ac71d2a5740"
+        },
+        {
+          "name": "drv-csv-parser-2.1.0-sources.jar",
+          "url": "drv-csv-parser-2.1.0-sources.jar",
+          "size": 1194,
+          "sha512": "029e1c90e86cb005bbc2bd714ad7c61a262cddd7557b7632c304b24ca7ae4e3a838c5cd9f45aea268b49c824a44af50064b3ab3430086bfbbe8d6d6b0f4cff2e",
+          "sha256": "0f3530d3f865dc3332e925b71cf631cec03165ec4555e5c754650d0eff42af2b",
+          "sha1": "4e259f24fd486aa689714fabb721d0d42b5f5d30",
+          "md5": "98384b656d4e58285d103ac71d2a5740"
+        }
+      ]
+    }
+  ]
+}

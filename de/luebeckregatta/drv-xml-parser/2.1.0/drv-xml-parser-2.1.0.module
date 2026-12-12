@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.luebeckregatta",
+    "module": "drv-xml-parser",
+    "version": "2.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "de.luebeckregatta",
+          "module": "drv-xml-model",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drv-xml-parser-2.1.0.jar",
+          "url": "drv-xml-parser-2.1.0.jar",
+          "size": 2922,
+          "sha512": "22239a377739638dc4862c461342612808860c61fc012fe238b750a9db795bf1e1117d4ee82a069d0faf7fc6a4a248f87b1bcdef54e5e96e4d489c3f341e3959",
+          "sha256": "aa956933eff5fc40a72a43a966e1dac34f54a9d4c7370aad8079fbebc8cf3db0",
+          "sha1": "5a3da2fabf474e32aecd4678bc15e28ff06095f4",
+          "md5": "73d569b594c3de75fe6d3253a5aebd54"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "tools.jackson.dataformat",
+          "module": "jackson-dataformat-xml",
+          "version": {
+            "requires": "3.1.8"
+          }
+        },
+        {
+          "group": "tools.jackson.module",
+          "module": "jackson-module-jakarta-xmlbind-annotations",
+          "version": {
+            "requires": "3.1.8"
+          }
+        },
+        {
+          "group": "de.luebeckregatta",
+          "module": "drv-xml-model",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drv-xml-parser-2.1.0.jar",
+          "url": "drv-xml-parser-2.1.0.jar",
+          "size": 2922,
+          "sha512": "22239a377739638dc4862c461342612808860c61fc012fe238b750a9db795bf1e1117d4ee82a069d0faf7fc6a4a248f87b1bcdef54e5e96e4d489c3f341e3959",
+          "sha256": "aa956933eff5fc40a72a43a966e1dac34f54a9d4c7370aad8079fbebc8cf3db0",
+          "sha1": "5a3da2fabf474e32aecd4678bc15e28ff06095f4",
+          "md5": "73d569b594c3de75fe6d3253a5aebd54"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "drv-xml-parser-2.1.0-sources.jar",
+          "url": "drv-xml-parser-2.1.0-sources.jar",
+          "size": 1287,
+          "sha512": "388cd75a5aece75e414674090defcfbe7955a74a504a12596f76151dfd678edf13984cd88ced7f6a11708fbb9724a651280ab776a9400ebfaee76acaae3eb868",
+          "sha256": "a0cecbad1cbf8f549950ddc527c358d73097320983da97e77c2a0ecf8fc4034b",
+          "sha1": "21feac9c50a09c785990a0804028c8854eda81d5",
+          "md5": "445685a51a168a3710d4ed980719eb0e"
+        },
+        {
+          "name": "drv-xml-parser-2.1.0-sources.jar",
+          "url": "drv-xml-parser-2.1.0-sources.jar",
+          "size": 1287,
+          "sha512": "388cd75a5aece75e414674090defcfbe7955a74a504a12596f76151dfd678edf13984cd88ced7f6a11708fbb9724a651280ab776a9400ebfaee76acaae3eb868",
+          "sha256": "a0cecbad1cbf8f549950ddc527c358d73097320983da97e77c2a0ecf8fc4034b",
+          "sha1": "21feac9c50a09c785990a0804028c8854eda81d5",
+          "md5": "445685a51a168a3710d4ed980719eb0e"
+        }
+      ]
+    }
+  ]
+}
